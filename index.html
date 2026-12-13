@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#173c32">
+  <title>Thamel Flowers | Thoughtful Blooms, Beautiful Moments</title>
+  <meta name="description" content="Discover luxury flower bouquets and thoughtful gifts at Thamel Flowers, Kathmandu.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">A little beauty, delivered with love <span>✦</span> Kathmandu Valley delivery</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Thamel Flowers home">
+      <span class="brand-mark">✿</span><span>THAMEL <b>FLOWERS</b><small>FLOWERS • GIFTS • MOMENTS</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+    <nav id="mainNav">
+      <a href="#home">Home</a><a href="#shop">Shop</a><a href="#story">Our Story</a><a href="#contact">Contact</a>
+    </nav>
+    <button class="cart-button" id="cartOpen" aria-label="Open shopping bag">Bag <span id="cartCount">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-image"></div>
+      <div class="hero-content">
+        <p class="eyebrow">THE ART OF GIVING FLOWERS</p>
+        <h1>Make every<br><em>moment</em> bloom.</h1>
+        <p class="hero-copy">Thoughtfully arranged flowers for the people and moments that matter most.</p>
+        <a class="button button-light" href="#shop">Explore the collection <span>↗</span></a>
+        <div class="hero-note"><span>✳</span> Handcrafted with care in Kathmandu</div>
+      </div>
+      <div class="hero-caption">FRESH FLOWERS · TIMELESS FEELINGS</div>
+    </section>
+
+    <section class="intro section-wrap">
+      <p class="eyebrow">A FLOWER FOR EVERY FEELING</p>
+      <h2>Some things are better<br>said with <em>flowers.</em></h2>
+      <p>From spontaneous surprises to once-in-a-lifetime celebrations, find a bouquet that says it beautifully.</p>
+    </section>
+
+    <section class="shop-section section-wrap" id="shop">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE COLLECTION</p><h2>Find your <em>perfect bloom</em></h2></div>
+        <div class="filters" id="filters">
+          <button class="filter active" data-filter="All">All flowers</button>
+          <button class="filter" data-filter="Roses">Roses</button>
+          <button class="filter" data-filter="Seasonal">Seasonal</button>
+          <button class="filter" data-filter="Luxury">Luxury</button>
+        </div>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="feature-band">
+      <div class="feature-photo"></div>
+      <div class="feature-copy"><p class="eyebrow">MADE WITH MEANING</p><h2>Not just flowers.<br><em>A feeling, wrapped.</em></h2><p>Every arrangement is prepared with a thoughtful eye, fresh blooms and a little extra love.</p><a href="#shop" class="text-link">Discover the collection ↗</a></div>
+    </section>
+
+    <section class="story section-wrap" id="story">
+      <div class="story-symbol">✿</div>
+      <p class="eyebrow">A NOTE FROM THAMEL</p>
+      <h2>Beauty in the little<br><em>things.</em></h2>
+      <p>At Thamel Flowers, we believe a beautiful bouquet can turn an ordinary day into a memory. We bring together fresh blooms, considered details and personal service to help you celebrate every chapter.</p>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div><p class="eyebrow">LET'S MAKE SOMEONE'S DAY</p><h2>Have something<br><em>special in mind?</em></h2><p>Tell us what you're celebrating. We'll help you find the right flowers.</p></div>
+      <a class="button button-dark" href="#" id="contactWhatsApp">Chat with us on WhatsApp ↗</a>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#home"><span class="brand-mark">✿</span><span>THAMEL <b>FLOWERS</b><small>FLOWERS • GIFTS • MOMENTS</small></span></a><p>Thoughtful blooms, beautiful moments.</p><small>© <span id="year"></span> Thamel Flowers. Made with care.</small></footer>
+
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping bag">
+    <div class="drawer-head"><h2>Your bag</h2><button id="cartClose" aria-label="Close bag">✕</button></div>
+    <div id="cartItems" class="cart-items"><p class="empty-cart">Your bag is waiting for something lovely.</p></div>
+    <div class="cart-bottom"><div class="total-line"><span>Subtotal</span><strong id="cartTotal">NPR 0</strong></div><p class="tiny-note">Delivery charges, if any, are confirmed on WhatsApp.</p><button class="button button-dark checkout" id="checkoutBtn">Order via WhatsApp ↗</button></div>
+  </aside>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
